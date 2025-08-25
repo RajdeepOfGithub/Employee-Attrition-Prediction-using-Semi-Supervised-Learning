@@ -11,7 +11,7 @@ Instead of relying on a large labeled dataset, the approach uses **unsupervised 
 
 ---
 
-##️ Methodology
+## Methodology
 ### 1. Unsupervised Labeling
 - Applied **KMeans clustering (k=500)** on **500K+ employee records**.  
 - Queried a **Subject Matter Expert (SME)** for 500 representative labels (Stay/Leave).  
